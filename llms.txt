@@ -1,0 +1,26 @@
+# Tanam Rumput
+
+> Tanam Rumput is a grass (turf) supplier and planting service in Malaysia, serving Selangor, Kuala Lumpur and Negeri Sembilan. Customers browse the website and order or ask for a quote on WhatsApp. (Pembekal rumput dan servis tanam rumput untuk Selangor, KL dan Negeri Sembilan.)
+
+- Website: https://tnmrumput.github.io/
+- WhatsApp / phone: +60 19-607 6000 (https://wa.me/60196076000)
+- Email: tnmrumput@gmail.com
+- Languages: Bahasa Malaysia, English
+
+## Prices (RM per piece; 1 piece = 1 ft x 2 ft = 2 sq ft)
+
+| Grass | Supply only (bekal sahaja) | Supply & planting (bekal & tanam) |
+|---|---|---|
+| Cow Grass (Rumput Karpet) | RM 1.70 | RM 3.50 |
+| Pearl Grass (Rumput Mutiara) | RM 2.60 | RM 4.60 |
+| Japanese Grass (Rumput Jepun) | RM 4.50 | RM 6.60 |
+| Philippine Grass (Rumput Filipina) | RM 2.60 | RM 4.60 |
+
+Prices are estimates; the final price depends on location, site access and quantity.
+
+## Services
+
+- Turf supply and delivery
+- Grass planting (ground levelling, sand, planting)
+- Ground preparation (topsoil, river sand, levelling)
+- Lawn maintenance (mowing, fertilising, weed control)
