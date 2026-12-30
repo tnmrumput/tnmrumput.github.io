@@ -54,13 +54,13 @@
   @media (max-width: 820px) { .nav-links a:not(.btn) { display: none; } }
 
   /* Hero */
-  .hero { background: var(--forest); color: var(--paper); position: relative; overflow: hidden; padding-bottom: 0; }
+  .hero { background: linear-gradient(90deg, rgba(20,45,28,.94) 0%, rgba(20,45,28,.86) 42%, rgba(20,45,28,.5) 100%), url("img/hero.jpg") center / cover no-repeat, var(--forest); color: var(--paper); position: relative; overflow: hidden; padding-bottom: 0; }
   .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 3rem; align-items: center; padding-bottom: 5rem; }
   .hero h1 em { font-style: normal; color: var(--lime); }
   .hero .eyebrow { color: var(--lime); }
   .hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.8rem; }
   .hero-stats { display: grid; gap: 1rem; }
-  .stat { background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14); border-radius: var(--radius); padding: 1.3rem 1.5rem; }
+  .stat { background: rgba(16, 36, 22, .72); backdrop-filter: blur(6px); border: 1px solid rgba(255, 255, 255, .18); border-radius: var(--radius); padding: 1.3rem 1.5rem; }
   .stat b { font-family: var(--display); font-size: 2.2rem; display: block; line-height: 1; color: var(--lime); }
   .blades { display: block; width: 100%; height: 70px; }
   @media (max-width: 820px) { .hero-grid { grid-template-columns: 1fr; } .hero-stats { grid-template-columns: repeat(3, 1fr); } .stat { padding: 1rem; } .stat b { font-size: 1.5rem; } }
@@ -306,12 +306,6 @@
     <span>© <span id="year"></span> <span data-biz="name"></span></span>
     <span data-bm="Rumput segar. Kerja kemas.">Fresh turf. Tidy work.</span>
   </div>
-  <div class="wrap credits">
-    <span data-bm="Kredit gambar (Wikimedia Commons, dipangkas):">Photo credits (Wikimedia Commons, cropped):</span>
-    <a href="https://commons.wikimedia.org/wiki/File:Lawned_garden_in_front_of_the_house_at_Trerice_-_geograph.org.uk_-_4977439.jpg" target="_blank" rel="noopener">Lawn 1</a> by Derek Voller, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a> ·
-    <a href="https://commons.wikimedia.org/wiki/File:Backyard_of_historic_Bovaird_House_2.JPG" target="_blank" rel="noopener">Lawn 2</a> and <a href="https://commons.wikimedia.org/wiki/File:Backyard_of_historic_Bovaird_House.JPG" target="_blank" rel="noopener">Lawn 4</a> by Brian Peiris, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a> ·
-    <a href="https://commons.wikimedia.org/wiki/File:Pond_and_lawn_in_front_of_house_in_Mansfield_Garden.jpg" target="_blank" rel="noopener">Lawn 3</a> by Pseudopanax, public domain
-  </div>
 </footer>
 
 <a class="wa-float" data-wa href="#" aria-label="WhatsApp">
@@ -339,19 +333,19 @@ const GRASSES = [
   { id: "cow", name: "Cow Grass", bm: "Rumput Karpet", price: 1.70, install: 3.50, a: "#4f9a3c", b: "#2c6a2a", tag: ["Best value", "Paling jimat"],
     en: "Broad-leaf, hardy and forgiving. The go-to choice for large yards, roadsides and shaded corners.",
     bmDesc: "Berdaun lebar, tahan lasak dan mudah dijaga. Pilihan utama untuk halaman luas, tepi jalan dan kawasan teduh.",
-    meta: [["Shade OK", "Tahan teduh"], ["Low care", "Mudah dijaga"]], photo: "img/cow.jpg", servicePhoto: "img/lawn-4.jpg" },
+    meta: [["Shade OK", "Tahan teduh"], ["Low care", "Mudah dijaga"]], photo: "img/cow.jpg", servicePhoto: "img/job-1.jpg" },
   { id: "pearl", name: "Pearl Grass", bm: "Rumput Mutiara", price: 2.60, install: 4.60, a: "#3f8a4a", b: "#1f5a35", tag: ["Popular", "Popular"],
     en: "Short, rounded leaves that grow slowly and stay neat. Great for home gardens with partial shade.",
     bmDesc: "Daun pendek dan bulat, tumbuh perlahan dan sentiasa kemas. Sesuai untuk taman rumah yang separa teduh.",
-    meta: [["Slow growing", "Tumbuh perlahan"], ["Shade OK", "Tahan teduh"]], photo: "img/pearl.jpg", servicePhoto: "img/lawn-2.jpg" },
+    meta: [["Slow growing", "Tumbuh perlahan"], ["Shade OK", "Tahan teduh"]], photo: "img/pearl.jpg", servicePhoto: "img/job-2.jpg" },
   { id: "japanese", name: "Japanese Grass", bm: "Rumput Jepun", price: 4.50, install: 6.60, a: "#6aa63a", b: "#3b7a2a", tag: ["Premium", "Premium"],
     en: "Fine, dense blades that form a soft carpet. Loves full sun and rewards regular trimming.",
     bmDesc: "Daun halus dan padat, membentuk hamparan lembut seperti permaidani. Suka matahari penuh dan lebih cantik jika kerap dipotong.",
-    meta: [["Full sun", "Matahari penuh"], ["Fine leaf", "Daun halus"]], photo: "img/japanese.jpg", servicePhoto: "img/lawn-3.jpg" },
+    meta: [["Full sun", "Matahari penuh"], ["Fine leaf", "Daun halus"]], photo: "img/japanese.jpg", servicePhoto: "img/job-4.jpg" },
   { id: "philippine", name: "Philippine Grass", bm: "Rumput Filipina", price: 2.60, install: 4.60, a: "#5c9c44", b: "#2e6e33", tag: ["Soft feel", "Lembut"],
     en: "Medium-fine texture with a lush look. A balanced pick between cost, comfort and appearance.",
     bmDesc: "Daun sederhana halus dan nampak subur. Pilihan seimbang dari segi harga, keselesaan dan rupa.",
-    meta: [["Full sun", "Matahari penuh"], ["Barefoot friendly", "Selesa dipijak"]], photo: "img/philippine.jpg", servicePhoto: "img/lawn-1.jpg" }
+    meta: [["Full sun", "Matahari penuh"], ["Barefoot friendly", "Selesa dipijak"]], photo: "img/philippine.jpg", servicePhoto: "img/job-3.jpg" }
 ];
 
 /* ================= Site logic ================= */
