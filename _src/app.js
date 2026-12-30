@@ -22,7 +22,7 @@ const GRASSES = [
       ms: "Berdaun lebar, tahan lasak dan mudah dijaga. Pilihan utama untuk halaman luas, tepi jalan dan kawasan teduh.",
       zh: "叶片宽大，耐用又好照顾。大面积庭院、路边和阴凉角落的首选。" },
     meta: [{ en: "Shade OK", ms: "Tahan teduh", zh: "耐阴" }, { en: "Low care", ms: "Mudah dijaga", zh: "容易照顾" }] },
-  { id: "pearl", price: 2.60, install: 4.60, photo: "img/pearl.jpg", servicePhoto: "img/home-2.jpg",
+  { id: "pearl", price: 2.60, install: 4.60, photo: "img/pearl.jpg", servicePhoto: "img/home-4.jpg",
     name: { en: "Pearl Grass", ms: "Rumput Mutiara", zh: "珍珠草" },
     tag: { en: "Popular", ms: "Popular", zh: "热门" },
     desc: {
@@ -30,7 +30,7 @@ const GRASSES = [
       ms: "Daun pendek dan bulat, tumbuh perlahan dan sentiasa kemas. Sesuai untuk taman rumah yang separa teduh.",
       zh: "叶片短而圆，生长缓慢，常保整齐。适合半阴的住家花园。" },
     meta: [{ en: "Slow growing", ms: "Tumbuh perlahan", zh: "生长缓慢" }, { en: "Shade OK", ms: "Tahan teduh", zh: "耐阴" }] },
-  { id: "japanese", price: 4.50, install: 6.60, photo: "img/japanese.jpg", servicePhoto: "img/home-3.jpg",
+  { id: "japanese", price: 4.50, install: 6.60, photo: "img/japanese.jpg", servicePhoto: "img/home-5.jpg",
     name: { en: "Japanese Grass", ms: "Rumput Jepun", zh: "日本草" },
     tag: { en: "Premium", ms: "Premium", zh: "高级" },
     desc: {
